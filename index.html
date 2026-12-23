@@ -115,26 +115,16 @@ h1 {
 </style>
 </head>
 <body>
-<div class="statusline"><div><span>[tmux] 17 sessions, 1 attached</span><span>16:50 23-Dec-26</span></div></div>
+<div class="statusline"><div><span>[tmux] 17 sessions, 0 attached</span><span>17:00 23-Dec-26</span></div></div>
 
 <div class="wrap">
   <header>
     <h1>tmux sessions</h1>
-    <p class="tally"><span><i class="dot wait"></i><b>2</b> waiting on me</span><span><i class="dot work"></i><b>1</b> working now</span><span><i class="dot idle"></i><b>4</b> agent idle</span><span><i class="dot gone"></i><b>10</b> agent exited</span></p>
-    <p class="stamp">Updated 23 Dec 2026, 16:50 UTC. One box per session on my cloud machine.</p>
+    <p class="tally"><span><i class="dot wait"></i><b>0</b> waiting on me</span><span><i class="dot work"></i><b>1</b> working now</span><span><i class="dot idle"></i><b>4</b> agent idle</span><span><i class="dot gone"></i><b>12</b> agent exited</span></p>
+    <p class="stamp">Updated 23 Dec 2026, 17:00 UTC. One box per session on my cloud machine.</p>
   </header>
 
   <main class="grid">
-    <div class="box">
-      <span class="top"><span class="nm">orchestrator</span><span class="pill wait">Waiting on me</span></span>
-      <span class="sum">Checking drone parts for US compliance claims</span>
-      <span class="need wait">Confirm which flight controller I meant by the nickname.</span>
-    </div>
-    <div class="box">
-      <span class="top"><span class="nm">data</span><span class="pill wait">Waiting on me</span></span>
-      <span class="sum">Tool that sends personal data deletion requests</span>
-      <span class="need wait">Finish the six web forms needing a CAPTCHA or phone number.</span>
-    </div>
     <div class="box">
       <span class="top"><span class="nm">fcclaude</span><span class="pill work">Working now</span></span>
       <span class="sum">Flight controller circuit board design in KiCad.</span>
@@ -159,6 +149,16 @@ h1 {
       <span class="top"><span class="nm">fpv</span><span class="pill idle">Agent idle</span></span>
       <span class="sum">Cloned a code repository; reading its README</span>
       <span class="need">Nothing pending. Idle since 14 Dec.</span>
+    </div>
+    <div class="box">
+      <span class="top"><span class="nm">data</span><span class="pill gone">Agent exited</span></span>
+      <span class="sum">Tool that sends personal data deletion requests</span>
+      <span class="need">Decide on web forms and whether to share a phone number.</span>
+    </div>
+    <div class="box">
+      <span class="top"><span class="nm">orchestrator</span><span class="pill gone">Agent exited</span></span>
+      <span class="sum">Checking drone parts for US compliance claims</span>
+      <span class="need">Answer open questions on parts, vendor query and scheduling.</span>
     </div>
     <div class="box">
       <span class="top"><span class="nm">physicalai</span><span class="pill gone">Agent exited</span></span>
